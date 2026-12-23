@@ -1,0 +1,525 @@
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="720"
+  height="410"
+  viewBox="0 0 720 410"
+  role="img"
+  aria-labelledby="title description"
+>
+
+  <title id="title">
+    GitHub public profile snapshot
+  </title>
+
+  <desc id="description">
+  Repositories: 6, Total stars: 1, Followers: 0, Total forks: 0, Following: 0, Primary languages: 1
+</desc>
+
+  <style>
+
+    text {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .metric-value {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 36px;
+      font-weight: 400;
+      letter-spacing: -1.5px;
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: translateY(4px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .metric {
+      animation: reveal 380ms ease-out both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .metric {
+        animation: none;
+      }
+    }
+
+  </style>
+
+  <!-- Pure white card background -->
+
+  <rect
+    x="0.5"
+    y="0.5"
+    width="719"
+    height="409"
+    rx="8"
+    fill="#FFFFFF"
+    stroke="#D5D7CD"
+  />
+
+  <!-- Header -->
+
+  <text
+    x="28"
+    y="39"
+    fill="#244E3B"
+    font-size="25"
+    style="font-family:Georgia,serif"
+  >
+    GitHub at a glance
+  </text>
+
+  <text
+    x="28"
+    y="62"
+    fill="#6D7168"
+    font-size="10"
+    letter-spacing="2"
+  >
+    PUBLIC PROFILE SNAPSHOT
+  </text>
+
+  <!-- Header divider -->
+
+  <line
+    x1="28"
+    y1="80"
+    x2="692"
+    y2="80"
+    stroke="#E5E7E2"
+  />
+
+  <!-- Vertical dividers -->
+
+  <line
+    x1="236"
+    y1="102"
+    x2="236"
+    y2="334"
+    stroke="#E5E7E2"
+  />
+
+  <line
+    x1="468"
+    y1="102"
+    x2="468"
+    y2="334"
+    stroke="#E5E7E2"
+  />
+
+  <!-- Horizontal divider -->
+
+  <line
+    x1="28"
+    y1="215"
+    x2="692"
+    y2="215"
+    stroke="#E5E7E2"
+  />
+
+  <!-- Statistics -->
+
+  
+        <g transform="translate(28,102)">
+
+          <g
+            class="metric"
+            style="animation-delay:0ms"
+          >
+
+            <!-- Soft colored icon background -->
+
+            <rect
+              x="0"
+              y="0"
+              width="38"
+              height="38"
+              rx="8"
+              fill="#EFF6FF"
+            />
+
+            <!-- Colorful icon -->
+
+            <g
+              transform="translate(7,7)"
+              fill="none"
+              stroke="#2563EB"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              
+      <path d="M4 3h14v18H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2"/>
+      <path d="M7 3v13M3 17h15"/>
+    
+            </g>
+
+            <!-- Metric number -->
+
+            <text
+              x="0"
+              y="78"
+              class="metric-value"
+              fill="#181a17"
+            >
+              6
+            </text>
+
+            <!-- Metric label -->
+
+            <text
+              x="0"
+              y="100"
+              font-size="13"
+              fill="#6d7168"
+            >
+              Repositories
+            </text>
+
+          </g>
+
+        </g>
+      
+        <g transform="translate(260,102)">
+
+          <g
+            class="metric"
+            style="animation-delay:65ms"
+          >
+
+            <!-- Soft colored icon background -->
+
+            <rect
+              x="0"
+              y="0"
+              width="38"
+              height="38"
+              rx="8"
+              fill="#FEF9C3"
+            />
+
+            <!-- Colorful icon -->
+
+            <g
+              transform="translate(7,7)"
+              fill="none"
+              stroke="#CA8A04"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              
+      <path
+        d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"
+        fill="#FACC15"
+      />
+    
+            </g>
+
+            <!-- Metric number -->
+
+            <text
+              x="0"
+              y="78"
+              class="metric-value"
+              fill="#181a17"
+            >
+              1
+            </text>
+
+            <!-- Metric label -->
+
+            <text
+              x="0"
+              y="100"
+              font-size="13"
+              fill="#6d7168"
+            >
+              Total stars
+            </text>
+
+          </g>
+
+        </g>
+      
+        <g transform="translate(492,102)">
+
+          <g
+            class="metric"
+            style="animation-delay:130ms"
+          >
+
+            <!-- Soft colored icon background -->
+
+            <rect
+              x="0"
+              y="0"
+              width="38"
+              height="38"
+              rx="8"
+              fill="#F3E8FF"
+            />
+
+            <!-- Colorful icon -->
+
+            <g
+              transform="translate(7,7)"
+              fill="none"
+              stroke="#7C3AED"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              
+      <circle cx="9" cy="7" r="3"/>
+      <path d="M3 20v-3a6 6 0 0 1 12 0v3"/>
+      <path d="M17 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 3 5"/>
+    
+            </g>
+
+            <!-- Metric number -->
+
+            <text
+              x="0"
+              y="78"
+              class="metric-value"
+              fill="#181a17"
+            >
+              0
+            </text>
+
+            <!-- Metric label -->
+
+            <text
+              x="0"
+              y="100"
+              font-size="13"
+              fill="#6d7168"
+            >
+              Followers
+            </text>
+
+          </g>
+
+        </g>
+      
+        <g transform="translate(28,227)">
+
+          <g
+            class="metric"
+            style="animation-delay:195ms"
+          >
+
+            <!-- Soft colored icon background -->
+
+            <rect
+              x="0"
+              y="0"
+              width="38"
+              height="38"
+              rx="8"
+              fill="#FFF7ED"
+            />
+
+            <!-- Colorful icon -->
+
+            <g
+              transform="translate(7,7)"
+              fill="none"
+              stroke="#EA580C"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              
+      <circle cx="6" cy="5" r="2"/>
+      <circle cx="18" cy="5" r="2"/>
+      <circle cx="12" cy="19" r="2"/>
+      <path d="M6 7v3a6 6 0 0 0 6 6m6-9v3a6 6 0 0 1-6 6v1"/>
+    
+            </g>
+
+            <!-- Metric number -->
+
+            <text
+              x="0"
+              y="78"
+              class="metric-value"
+              fill="#181a17"
+            >
+              0
+            </text>
+
+            <!-- Metric label -->
+
+            <text
+              x="0"
+              y="100"
+              font-size="13"
+              fill="#6d7168"
+            >
+              Total forks
+            </text>
+
+          </g>
+
+        </g>
+      
+        <g transform="translate(260,227)">
+
+          <g
+            class="metric"
+            style="animation-delay:260ms"
+          >
+
+            <!-- Soft colored icon background -->
+
+            <rect
+              x="0"
+              y="0"
+              width="38"
+              height="38"
+              rx="8"
+              fill="#ECFDF5"
+            />
+
+            <!-- Colorful icon -->
+
+            <g
+              transform="translate(7,7)"
+              fill="none"
+              stroke="#059669"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              
+      <circle cx="10" cy="7" r="4"/>
+      <path d="M3 21v-3a7 7 0 0 1 14 0v3"/>
+      <path d="M20 8v6m-3-3h6"/>
+    
+            </g>
+
+            <!-- Metric number -->
+
+            <text
+              x="0"
+              y="78"
+              class="metric-value"
+              fill="#181a17"
+            >
+              0
+            </text>
+
+            <!-- Metric label -->
+
+            <text
+              x="0"
+              y="100"
+              font-size="13"
+              fill="#6d7168"
+            >
+              Following
+            </text>
+
+          </g>
+
+        </g>
+      
+        <g transform="translate(492,227)">
+
+          <g
+            class="metric"
+            style="animation-delay:325ms"
+          >
+
+            <!-- Soft colored icon background -->
+
+            <rect
+              x="0"
+              y="0"
+              width="38"
+              height="38"
+              rx="8"
+              fill="#ECFEFF"
+            />
+
+            <!-- Colorful icon -->
+
+            <g
+              transform="translate(7,7)"
+              fill="none"
+              stroke="#0891B2"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              
+      <path d="m8 6-6 6 6 6"/>
+      <path d="m16 6 6 6-6 6"/>
+      <path d="m14 3-4 18"/>
+    
+            </g>
+
+            <!-- Metric number -->
+
+            <text
+              x="0"
+              y="78"
+              class="metric-value"
+              fill="#181a17"
+            >
+              1
+            </text>
+
+            <!-- Metric label -->
+
+            <text
+              x="0"
+              y="100"
+              font-size="13"
+              fill="#6d7168"
+            >
+              Primary languages
+            </text>
+
+          </g>
+
+        </g>
+      
+
+  <!-- Footer -->
+
+  <line
+    x1="28"
+    y1="355"
+    x2="692"
+    y2="355"
+    stroke="#E5E7E2"
+  />
+
+  <circle
+    cx="34"
+    cy="380"
+    r="4"
+    fill="#059669"
+  />
+
+  <text
+    x="46"
+    y="384"
+    fill="#6D7168"
+    font-size="11"
+  >
+    GitHub public data · Snapshot at import
+  </text>
+
+</svg>
