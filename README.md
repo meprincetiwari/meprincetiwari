@@ -1,12 +1,10 @@
-<p align="center">
-  <code>$ whoami</code>
-</p>
+<p align="center">Hey there, I&#39;m</p>
 
-<h1 align="center">
-  <code>Welcome! I&#39;m Prince Tiwari</code>
-</h1>
+<h1 align="center">Prince Tiwari</h1>
 
-<p align="center"><code>&gt; QA Automation Engineer</code></p>
+<h3 align="center">QA Automation Engineer</h3>
+
+---
 
 ## About Me
 
