@@ -83,34 +83,12 @@
 
 ## Featured Projects
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3>📁 <a href="https://github.com/meprincetiwari/Playwright">Playwright</a></h3>
-<p>Playwright Automation</p>
-<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="16" height="16" alt="" /> JavaScript &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></p>
-<p><a href="https://github.com/meprincetiwari/Playwright">Repository ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>📁 <a href="https://github.com/meprincetiwari/meprincetiwari">meprincetiwari</a></h3>
-<p>GitHub profile README</p>
-<p><img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></p>
-<p><a href="https://github.com/meprincetiwari/meprincetiwari">Repository ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>📁 <a href="https://github.com/meprincetiwari/Knowledge-Hub">Knowledge-Hub</a></h3>
-<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="16" height="16" alt="" /> JavaScript &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></p>
-<p><a href="https://github.com/meprincetiwari/Knowledge-Hub">Repository ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>📁 <a href="https://github.com/meprincetiwari/Airgeddon">Airgeddon</a></h3>
-<p><img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></p>
-<p><a href="https://github.com/meprincetiwari/Airgeddon">Repository ↗</a></p>
-</td>
-</tr>
-</table>
+<ul>
+<li><strong><a href="https://github.com/meprincetiwari/Playwright">Playwright</a></strong> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="16" height="16" alt="" /> JavaScript &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></li>
+<li><strong><a href="https://github.com/meprincetiwari/meprincetiwari">meprincetiwari</a></strong> &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></li>
+<li><strong><a href="https://github.com/meprincetiwari/Airgeddon">Airgeddon</a></strong> &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></li>
+<li><strong><a href="https://github.com/meprincetiwari/proton">proton</a></strong> &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></li>
+</ul>
 
 ## GitHub Statistics
 
