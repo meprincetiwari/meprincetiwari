@@ -85,9 +85,10 @@
 
 <ul>
 <li><strong><a href="https://github.com/meprincetiwari/Playwright">Playwright</a></strong> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="16" height="16" alt="" /> JavaScript &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></li>
-<li><strong><a href="https://github.com/meprincetiwari/meprincetiwari">meprincetiwari</a></strong> &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></li>
+<li><strong><a href="https://github.com/meprincetiwari/meprincetiwari">meprincetiwari</a></strong> &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%201-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 1" /></li>
 <li><strong><a href="https://github.com/meprincetiwari/Airgeddon">Airgeddon</a></strong> &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></li>
 <li><strong><a href="https://github.com/meprincetiwari/proton">proton</a></strong> &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></li>
+<li><strong><a href="https://github.com/meprincetiwari/rusk_">rusk_</a></strong> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kotlin/kotlin-original.svg" width="16" height="16" alt="" /> Kotlin &nbsp; <img src="https://img.shields.io/badge/Stars%200-CA8A04?style=flat-square&amp;logoColor=white" alt="Stars 0" /> &nbsp; <img src="https://img.shields.io/badge/Forks%200-EA580C?style=flat-square&amp;logoColor=white" alt="Forks 0" /></li>
 </ul>
 
 ## GitHub Statistics
@@ -101,7 +102,7 @@
 ### Public Profile Snapshot
 
 <p align="center">
-<img src="fixmygithub-assets/snapshot-56301b7fddbc79e9.svg" alt="Repositories: 6, Total stars: 0, Followers: 0, Total forks: 0, Following: 0, Primary languages: 1" width="100%" />
+<img src="fixmygithub-assets/snapshot-ea8cdeb3ae6dcf5c.svg" alt="Repositories: 7, Total stars: 0, Followers: 0, Total forks: 1, Following: 0, Primary languages: 2" width="100%" />
 </p>
 
 ## Connect With Me
