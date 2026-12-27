@@ -108,3 +108,7 @@
 ## Connect With Me
 
 <p><a href="https://github.com/meprincetiwari"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" width="32" height="32" alt="GitHub" /></a> <a href="https://linkedin.com/in/meprincetiwari"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn" /></a> <a href="https://telegram.me/meprincetiwari"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="32" height="32" alt="Telegram" /></a> <a href="https://outlook.live.com/mail/0/deeplink/compose?to=meprincetiwari%40outlook.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email" /></a></p>
+
+<!-- fixmygithub:developer-card:start -->
+[![Developer Card](./fixmygithub-assets/developer-card-8ace32f25079a42083dfccff454efa5fc9f62b8ea65f3585d8c8723fa8605e39.png)](https://github.com/meprincetiwari)
+<!-- fixmygithub:developer-card:end -->
