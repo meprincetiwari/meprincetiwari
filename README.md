@@ -1,5 +1,5 @@
 <!-- fixmygithub:developer-card:start -->
-<p align="center"><a href="https://github.com/meprincetiwari"><img src="./fixmygithub-assets/developer-card-1d20cc245c76f33f8c3c62545a6a71157a80b83bd6318279cea260b2291f4d14.png" width="520" alt="Developer Card" /></a></p>
+<p align="center"><a href="https://github.com/meprincetiwari"><img src="./fixmygithub-assets/developer-card-9f696818ca5ed1369824fd04a62e51b5f29abc8ced995048edfb0b2c3fe6cc94.png" width="520" alt="Developer Card" /></a></p>
 <!-- fixmygithub:developer-card:end -->
 
 <p align="left">
